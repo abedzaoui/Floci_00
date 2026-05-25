@@ -42,6 +42,8 @@ public class Instance {
     private String region;
     private List<Tag> tags = new ArrayList<>();
 
+    private String rootVolumeId;
+
     // Docker backing fields (not serialised to AWS wire format)
     private String dockerContainerId;
     private String containerBridgeIp;
@@ -155,4 +157,7 @@ public class Instance {
 
     public String getContainerBridgeIp() { return containerBridgeIp; }
     public void setContainerBridgeIp(String containerBridgeIp) { this.containerBridgeIp = containerBridgeIp; }
+
+    public String getRootVolumeId() { return rootVolumeId; }
+    public void setRootVolumeId(String rootVolumeId) { this.rootVolumeId = rootVolumeId; }
 }
